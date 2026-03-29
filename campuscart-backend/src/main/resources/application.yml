@@ -1,0 +1,23 @@
+server:
+  port: 8080
+
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/campuscart?createDatabaseIfNotExist=true&useSSL=false
+    username: root
+    password: soham
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+        dialect: org.hibernate.dialect.MySQL8Dialect
+
+app:
+  jwtSecret: 9fa3b8c2d5e7f1a4e6b8c2d5e7f1a4e6b8c2d5e7f1a4e6b8c2d5e7f1a4e6b8c2 # Example 256-bit key
+  jwtExpirationMs: 86400000 # 24 hours
+  uploadDir: uploads/

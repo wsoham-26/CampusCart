@@ -1,0 +1,17 @@
+# Backend
+campuscart-backend/target/
+campuscart-backend/.settings/
+campuscart-backend/.project
+campuscart-backend/.classpath
+campuscart-backend/bin/
+
+# Frontend
+campuscart-frontend/node_modules/
+campuscart-frontend/dist/
+campuscart-frontend/.env
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.log
